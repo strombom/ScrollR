@@ -1,0 +1,3 @@
+#define IDI_SCROLLR 101
+#define IDI_PAUSED 102
+#define IDI_BLINK 103
